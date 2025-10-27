@@ -1,1 +1,1 @@
-# awesome-x402-security
+# Awesome x402 Security 🛡️🤖
